@@ -1,20 +1,20 @@
 {
-  "name": "pystow",
-  "package": "pystow",
-  "version": "1.0.0",
-  "title": "مكتبة pystow — مكتبة pystow للغة APL للغة APL",
-  "description": "مكتبة pystow للغة APL. كلمات عربية للغة APL تلف حزمة pystow.",
-  "entry": "pystow_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pystow"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pystow"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pystow"
+ "name": "pystow",
+ "package": "pystow",
+ "version": "1.0.0",
+ "title": "مكتبة pystow للغة APL",
+ "description": "مكتبة pystow للغة APL. كلمات عربية للغة APL تلف حزمة pystow.",
+ "entry": "pystow_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pystow"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pystow"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pystow"
 }
