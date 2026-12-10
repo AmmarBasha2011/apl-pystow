@@ -3,7 +3,7 @@
  "package": "pystow",
  "version": "1.0.0",
  "title": "مكتبة pystow للغة APL",
- "description": "مكتبة pystow للغة APL. كلمات عربية للغة APL تلف حزمة pystow.",
+ "description": "تحديد مكان تخزين بيانات التطبيق بأسماء عربية: الإعدادات والكاش.",
  "entry": "pystow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
